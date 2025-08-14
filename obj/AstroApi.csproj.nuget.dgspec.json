@@ -1,0 +1,237 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/nina/AstroApi/AstroApi.csproj": {}
+  },
+  "projects": {
+    "/Users/nina/AstroApi/AstroApi.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/nina/AstroApi/AstroApi.csproj",
+        "projectName": "AstroApi",
+        "projectPath": "/Users/nina/AstroApi/AstroApi.csproj",
+        "packagesPath": "/Users/nina/.nuget/packages/",
+        "outputPath": "/Users/nina/AstroApi/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/nina/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/nina/SharpAstrology.HumanDesign/SharpAstrology.HumanDesign.csproj": {
+                "projectPath": "/Users/nina/SharpAstrology.HumanDesign/SharpAstrology.HumanDesign.csproj"
+              },
+              "/Users/nina/SharpAstrology.West/SharpAstrology.West.csproj": {
+                "projectPath": "/Users/nina/SharpAstrology.West/SharpAstrology.West.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/nina/SharpAstrology.HumanDesign/SharpAstrology.HumanDesign.csproj": {
+      "version": "1.1.2",
+      "restore": {
+        "projectUniqueName": "/Users/nina/SharpAstrology.HumanDesign/SharpAstrology.HumanDesign.csproj",
+        "projectName": "SharpAstrology.HumanDesign",
+        "projectPath": "/Users/nina/SharpAstrology.HumanDesign/SharpAstrology.HumanDesign.csproj",
+        "packagesPath": "/Users/nina/.nuget/packages/",
+        "outputPath": "/Users/nina/SharpAstrology.HumanDesign/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/nina/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "SharpAstrology.Base": {
+              "target": "Package",
+              "version": "[0.8.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.19, 8.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.19, 8.0.19]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/nina/SharpAstrology.West/SharpAstrology.West.csproj": {
+      "version": "0.1.0-preview.4",
+      "restore": {
+        "projectUniqueName": "/Users/nina/SharpAstrology.West/SharpAstrology.West.csproj",
+        "projectName": "SharpAstrology.West",
+        "projectPath": "/Users/nina/SharpAstrology.West/SharpAstrology.West.csproj",
+        "packagesPath": "/Users/nina/.nuget/packages/",
+        "outputPath": "/Users/nina/SharpAstrology.West/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/nina/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "SharpAstrology.Base": {
+              "target": "Package",
+              "version": "[*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.19, 8.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.19, 8.0.19]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
